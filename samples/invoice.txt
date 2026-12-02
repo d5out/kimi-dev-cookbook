@@ -1,0 +1,18 @@
+EXAMPLE LAB SUPPLIES LTD
+Unit 4, Example Business Park, Leeds LS1 4AP
+VAT Reg: GB 000 0000 00 (sample)
+
+INVOICE  No. ELS-2026-0412
+Date: 3 November 2026
+Bill to: Example Fertility Clinic Ltd
+
+Description                         Qty   Unit price
+Culture media, 50 ml                 12      £38.50
+Embryo slides (pack of 25)            4      £61.00
+Cryo straws (box of 100)              2     £145.00
+
+Subtotal                                    £996.00
+VAT @ 20%                                   £199.20
+TOTAL DUE                                 £1,195.20
+
+Payment terms: 30 days.

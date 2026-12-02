@@ -1,0 +1,3 @@
+# Lets the examples run from a fresh clone without `pip install -e .`
+import pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))

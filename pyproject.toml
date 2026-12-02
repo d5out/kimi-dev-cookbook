@@ -1,0 +1,15 @@
+[project]
+name = "kimi-dev-cookbook"
+version = "0.1.0"
+description = "Production patterns for the Kimi API: privacy-first prompts, audited tool calls, validated JSON output, long-document Q&A. Tested against kimi-k3."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["openai>=1.40"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["kimi_cookbook"]
